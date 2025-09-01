@@ -1,15 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="c7e5d7b3-dc23-47f9-9aef-5730c22abcea" name="Changes" comment="" />
+    <list default="true" id="c7e5d7b3-dc23-47f9-9aef-5730c22abcea" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/metodos/Trabalho1.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/metodos/Trabalho1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/metodos/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/RedesNeuraisRaiz.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/RedesNeuraisRaiz.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/funcoes.py" beforeDir="false" afterPath="$PROJECT_DIR$/__main__.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "erlon-wandenkolk"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/erlon-wandenkolk/EstudosRedesNeurais",
+    "accountId": "7940638d-abd1-42f9-99df-d17aba8f13ef"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7
 }]]></component>
@@ -22,9 +52,15 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "git-widget-placeholder": "main"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\RedesNeuraisRaiz" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
